@@ -25,7 +25,7 @@ We dug through their 2026 lab data to bring you the absolute best standard-sized
 
 If you want squeaky-clean dishes, dry plastics, and whisper-quiet operation, these models dominated the lab tests.
 
-### 1. The Premium Kings: [Bosch Benchmark & 800 Series](https://www.amazon.com/dp/B0FBY6WX38?tag=crwatchdog-20)
+### 1. The Premium Kings: [Bosch Benchmark & 800 Series](https://www.amazon.com/dp/B0FBYFVBHV?tag=crwatchdog-20)
 
 <p style="text-align: center;">
   <img 
@@ -35,7 +35,7 @@ If you want squeaky-clean dishes, dry plastics, and whisper-quiet operation, the
   />
 </p>
 <div style="text-align:center; margin: 1.75rem 0;">
-  <a href="https://www.amazon.com/dp/B0FBY6WX38?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
+  <a href="https://www.amazon.com/dp/B0FBYFVBHV?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
 </div>
 
 * **Models:** Bosch Benchmark SHP9PCM5N (Score: 85, ~$2,497) | Bosch 800 Series SHX78CM5N (Score: 85, ~$1,935)
@@ -69,7 +69,7 @@ If you want squeaky-clean dishes, dry plastics, and whisper-quiet operation, the
 * **Estimated Price:** $2,399
 * **The Watchdog Take:** Miele is legendary for its build quality, earning top-tier scores in both predicted reliability and owner satisfaction. This specific model features best-in-class energy efficiency, top-mounted touch controls, and a unique automatic detergent dispenser that perfectly portions your soap for you. However, its drying performance is only middling, which is slightly disappointing for a machine that costs over $2,000.
 
-### 4. The Value Picks: [Bosch 300 Series](https://www.amazon.com/dp/B0FBXWQTDR?tag=crwatchdog-20)
+### 4. The Value Picks: [Bosch 300 Series](https://www.amazon.com/dp/B0FBY963J3?tag=crwatchdog-20)
 
 <p style="text-align: center;">
   <img 
@@ -79,7 +79,7 @@ If you want squeaky-clean dishes, dry plastics, and whisper-quiet operation, the
   />
 </p>
 <div style="text-align:center; margin: 1.75rem 0;">
-  <a href="https://www.amazon.com/dp/B0FBXWQTDR?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
+  <a href="https://www.amazon.com/dp/B0FBY963J3?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
 </div>
 
 * **Models:** Bosch 300 Series SHE53C85N (Score: 81, ~$1,099) | Bosch 300 Series SHE3ADF5N (Score: 79, ~$649)

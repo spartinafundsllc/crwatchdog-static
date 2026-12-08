@@ -37,20 +37,20 @@ Here is the definitive watchdog breakdown of the top **Consumer Reports Recommen
 
 | Model | Overall Score | Sound Quality | Active Noise Reduction | Key Standout Feature | Est. Price | The Watchdog Verdict |
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- |
-| **[Apple AirPods Max 2](https://www.amazon.com/s?k=Apple+AirPods+Max+2&tag=crwatchdog-20)** | **80** | Excellent | Excellent | Computational audio, elite transparency | From $449 | #1 Co-Winner: Pinnacle of acoustic fidelity and ANC isolation. |
+| **[Apple AirPods Max 2](https://www.amazon.com/dp/B0GSS4SGZR?tag=crwatchdog-20)** | **80** | Excellent | Excellent | Computational audio, elite transparency | From $449 | #1 Co-Winner: Pinnacle of acoustic fidelity and ANC isolation. |
 | **[Apple AirPods Max (USB-C)](https://www.amazon.com/dp/B0DGJC52FP?tag=crwatchdog-20)** | **80** | Very Good | Excellent | Modern USB-C charging, Apple ecosystem | From $479 | #1 Co-Winner: Flawless everyday ANC powerhouse for iOS users. |
-| **[Bose QuietComfort Headphones (2nd Gen)](https://www.amazon.com/dp/B0CCZ26B5V?tag=crwatchdog-20)** | **79** | Very Good | Excellent | Legendary lightweight comfort, plush seal | From $359 | The gold standard for frequent flyers and all-day office comfort. |
-| **[Bowers & Wilkins Px7 S2e](https://www.amazon.com/dp/B0CH1LT68Z?tag=crwatchdog-20)** | **79** | Very Good | Excellent | 24-bit DSP audio processing, luxury build | $400.00 | Audiophile-grade acoustic tuning wrapped in high-end design. |
-| **[Sennheiser Momentum 5](https://www.amazon.com/s?k=Sennheiser+Momentum+Wireless+Headphones&tag=crwatchdog-20)** | **78** | Very Good | Excellent | Studio-grade bass response, marathon battery | From $399 | Dynamic acoustic detail for serious music lovers. |
-| **[Sonos Ace](https://www.amazon.com/dp/B0CYHGTMNH?tag=crwatchdog-20)** | **78** | Very Good | Very Good | TV Audio Swap with Sonos soundbars | From $329 | Best for home theater lovers; seamless TV-to-headphone swap. |
-| **[Bang & Olufsen Beoplay HX](https://www.amazon.com/dp/B08V3PVDLB?tag=crwatchdog-20)** | **77** | Very Good | Excellent | Lambskin leather & anodized aluminum | $750.00 | Ultra-luxury design statement with refined, balanced audio. |
-| **[Dyson OnTrac](https://www.amazon.com/s?k=Dyson+OnTrac+Wireless+Headphones&tag=crwatchdog-20)** | **76** | Very Good | Excellent | 55-hour battery, customizable ear caps | From $499 | Striking industrial aesthetic with massive battery longevity. |
-| **[Bose QuietComfort Ultra (2nd Gen)](https://www.amazon.com/dp/B0CFW5Z7D2?tag=crwatchdog-20)** | **76** | Very Good | Excellent | Immersive Spatial Audio, CustomTune | From $399 | Class-leading noise cancellation with spatial soundstage. |
-| **[Fender Audio MIX](https://www.amazon.com/s?k=Fender+Audio+MIX+Headphones&tag=crwatchdog-20)** | **76** | Very Good | Excellent | Musician-inspired voicing, punchy mids | From $299 | Robust build quality with rock-solid instrument separation. |
-| **[Bose QuietComfort Wireless](https://www.amazon.com/dp/B0CCZ26B5V?tag=crwatchdog-20)** | **75** | Very Good | Excellent | Classic QuietComfort ergonomic fit | From $299 | Proven, dependable travel companion that silences jet engines. |
-| **[Sennheiser Accentum Wireless](https://www.amazon.com/dp/B0CNL9K9Q4?tag=crwatchdog-20)** | **74** | Very Good | Excellent | 50-hour battery runtime under $200 | $190.00 | Impressive stamina and clean Sennheiser acoustics on a budget. |
-| **[Sennheiser Accentum Plus](https://www.amazon.com/dp/B0CSP77BD5?tag=crwatchdog-20)** | **74** | Very Good | Excellent | **CR Smart Buy**: Fast-charging, touch controls | From $129 | **Best Value Winner**: Flagship ANC performance at a fraction of the cost. |
-| **[Sennheiser Momentum 4 Wireless](https://www.amazon.com/dp/B0B6GHW1SX?tag=crwatchdog-20)** | **74** | Very Good | Excellent | 60-hour class-leading battery life | From $213 | Exceptional battery champion that barely ever needs a charge. |
+| **[Bose QuietComfort Headphones (2nd Gen)](https://www.amazon.com/dp/B0GXW9C8QC?tag=crwatchdog-20)** | **79** | Very Good | Excellent | Legendary lightweight comfort, plush seal | From $359 | The gold standard for frequent flyers and all-day office comfort. |
+| **[Bowers & Wilkins Px7 S2e](https://www.amazon.com/dp/B0CH1LT84X?tag=crwatchdog-20)** | **79** | Very Good | Excellent | 24-bit DSP audio processing, luxury build | $400.00 | Audiophile-grade acoustic tuning wrapped in high-end design. |
+| **[Sennheiser Momentum 5](https://www.amazon.com/dp/B0H1YDZJQP?tag=crwatchdog-20)** | **78** | Very Good | Excellent | Studio-grade bass response, marathon battery | From $399 | Dynamic acoustic detail for serious music lovers. |
+| **[Sonos Ace](https://www.amazon.com/dp/B0CYHGPP1L?tag=crwatchdog-20)** | **78** | Very Good | Very Good | TV Audio Swap with Sonos soundbars | From $329 | Best for home theater lovers; seamless TV-to-headphone swap. |
+| **[Bang & Olufsen Beoplay HX](https://www.amazon.com/dp/B08TZRP19J?tag=crwatchdog-20)** | **77** | Very Good | Excellent | Lambskin leather & anodized aluminum | $750.00 | Ultra-luxury design statement with refined, balanced audio. |
+| **[Dyson OnTrac](https://www.amazon.com/dp/B0D7X97N7B?tag=crwatchdog-20)** | **76** | Very Good | Excellent | 55-hour battery, customizable ear caps | From $499 | Striking industrial aesthetic with massive battery longevity. |
+| **[Bose QuietComfort Ultra (2nd Gen)](https://www.amazon.com/dp/B0FDKR293G?tag=crwatchdog-20)** | **76** | Very Good | Excellent | Immersive Spatial Audio, CustomTune | From $399 | Class-leading noise cancellation with spatial soundstage. |
+| **[Fender Audio MIX](https://www.amazon.com/dp/B0H5YJRDSH?tag=crwatchdog-20)** | **76** | Very Good | Excellent | Musician-inspired voicing, punchy mids | From $299 | Robust build quality with rock-solid instrument separation. |
+| **[Bose QuietComfort Wireless](https://www.amazon.com/dp/B0GXW9C8QC?tag=crwatchdog-20)** | **75** | Very Good | Excellent | Classic QuietComfort ergonomic fit | From $299 | Proven, dependable travel companion that silences jet engines. |
+| **[Sennheiser Accentum Wireless](https://www.amazon.com/dp/B0CGR586KV?tag=crwatchdog-20)** | **74** | Very Good | Excellent | 50-hour battery runtime under $200 | $190.00 | Impressive stamina and clean Sennheiser acoustics on a budget. |
+| **[Sennheiser Accentum Plus](https://www.amazon.com/s?k=Sennheiser+Accentum+Plus+Wireless+Headphones&tag=crwatchdog-20)** | **74** | Very Good | Excellent | **CR Smart Buy**: Fast-charging, touch controls | From $129 | **Best Value Winner**: Flagship ANC performance at a fraction of the cost. |
+| **[Sennheiser Momentum 4 Wireless](https://www.amazon.com/dp/B0B6G9TPNQ?tag=crwatchdog-20)** | **74** | Very Good | Excellent | 60-hour class-leading battery life | From $213 | Exceptional battery champion that barely ever needs a charge. |
 
 </div>
 
@@ -60,7 +60,7 @@ Here is the definitive watchdog breakdown of the top **Consumer Reports Recommen
 
 ---
 
-### 1. The Overall Performance Champions: [Apple AirPods Max 2](https://www.amazon.com/s?k=Apple+AirPods+Max+2&tag=crwatchdog-20) & [AirPods Max (USB-C)](https://www.amazon.com/dp/B0DGJC52FP?tag=crwatchdog-20)
+### 1. The Overall Performance Champions: [Apple AirPods Max 2](https://www.amazon.com/dp/B0GSS4SGZR?tag=crwatchdog-20) & [AirPods Max (USB-C)](https://www.amazon.com/dp/B0DGJC52FP?tag=crwatchdog-20)
 
 * **Overall Score:** **80** (Highest in Test)
 * **Sound Quality:** Excellent / Very Good
@@ -99,7 +99,7 @@ In Consumer Reports' testing, external rumble was virtually eradicated, while Ap
 
 ---
 
-### 2. The Benchmark for Travel & Commuting: [Bose QuietComfort Headphones (2nd Gen)](https://www.amazon.com/dp/B0CCZ26B5V?tag=crwatchdog-20)
+### 2. The Benchmark for Travel & Commuting: [Bose QuietComfort Headphones (2nd Gen)](https://www.amazon.com/dp/B0GXW9C8QC?tag=crwatchdog-20)
 
 * **Overall Score:** **79**
 * **Sound Quality:** Very Good
@@ -108,7 +108,7 @@ In Consumer Reports' testing, external rumble was virtually eradicated, while Ap
 
 <div style="text-align:center; margin: 1.75rem 0;">
   <a
-    href="https://www.amazon.com/dp/B0CCZ26B5V?tag=crwatchdog-20"
+    href="https://www.amazon.com/dp/B0D4Z9C562?tag=crwatchdog-20"
     target="_blank"
     rel="sponsored nofollow noopener"
     style="
@@ -138,7 +138,7 @@ Where Bose decisively beats Apple is in weight and all-day ergonomic comfort. Wi
 
 ---
 
-### 3. The Audiophile's Luxury Pick: [Bowers & Wilkins Px7 S2e](https://www.amazon.com/dp/B0CH1LT68Z?tag=crwatchdog-20)
+### 3. The Audiophile's Luxury Pick: [Bowers & Wilkins Px7 S2e](https://www.amazon.com/dp/B0CH1LT84X?tag=crwatchdog-20)
 
 * **Overall Score:** **79**
 * **Sound Quality:** Very Good
@@ -147,7 +147,7 @@ Where Bose decisively beats Apple is in weight and all-day ergonomic comfort. Wi
 
 <div style="text-align:center; margin: 1.75rem 0;">
   <a
-    href="https://www.amazon.com/dp/B0CH1LT68Z?tag=crwatchdog-20"
+    href="https://www.amazon.com/dp/B0CH1LT84X?tag=crwatchdog-20"
     target="_blank"
     rel="sponsored nofollow noopener"
     style="
@@ -177,7 +177,7 @@ Consumer Reports highlighted both its excellent active noise cancellation and it
 
 ---
 
-### 4. The Home Theater & TV Companion: [Sonos Ace](https://www.amazon.com/dp/B0CYHGTMNH?tag=crwatchdog-20)
+### 4. The Home Theater & TV Companion: [Sonos Ace](https://www.amazon.com/dp/B0CYHGPP1L?tag=crwatchdog-20)
 
 * **Overall Score:** **78**
 * **Sound Quality:** Very Good
@@ -186,7 +186,7 @@ Consumer Reports highlighted both its excellent active noise cancellation and it
 
 <div style="text-align:center; margin: 1.75rem 0;">
   <a
-    href="https://www.amazon.com/dp/B0CYHGTMNH?tag=crwatchdog-20"
+    href="https://www.amazon.com/dp/B0CYHGPP1L?tag=crwatchdog-20"
     target="_blank"
     rel="sponsored nofollow noopener"
     style="
@@ -216,7 +216,7 @@ Its signature superpower is **TV Audio Swap**: with a single tap of a button, yo
 
 ---
 
-### 5. The Best Value & "CR Smart Buy": [Sennheiser Accentum Plus](https://www.amazon.com/dp/B0CSP77BD5?tag=crwatchdog-20)
+### 5. The Best Value & "CR Smart Buy": [Sennheiser Accentum Plus](https://www.amazon.com/s?k=Sennheiser+Accentum+Plus+Wireless+Headphones&tag=crwatchdog-20)
 
 * **Overall Score:** **74** (**Consumer Reports Smart Buy**)
 * **Sound Quality:** Very Good
@@ -225,7 +225,7 @@ Its signature superpower is **TV Audio Swap**: with a single tap of a button, yo
 
 <div style="text-align:center; margin: 1.75rem 0;">
   <a
-    href="https://www.amazon.com/dp/B0CSP77BD5?tag=crwatchdog-20"
+    href="https://www.amazon.com/s?k=Sennheiser+Accentum+Plus+Wireless+Headphones&tag=crwatchdog-20"
     target="_blank"
     rel="sponsored nofollow noopener"
     style="
@@ -255,7 +255,7 @@ The "Plus" model upgrades the standard Accentum with intuitive capacitive touch 
 
 ---
 
-### 6. The Battery Marathon King: [Sennheiser Momentum 4 Wireless](https://www.amazon.com/dp/B0B6GHW1SX?tag=crwatchdog-20)
+### 6. The Battery Marathon King: [Sennheiser Momentum 4 Wireless](https://www.amazon.com/dp/B0B6G9TPNQ?tag=crwatchdog-20)
 
 * **Overall Score:** **74**
 * **Sound Quality:** Very Good
@@ -264,7 +264,7 @@ The "Plus" model upgrades the standard Accentum with intuitive capacitive touch 
 
 <div style="text-align:center; margin: 1.75rem 0;">
   <a
-    href="https://www.amazon.com/dp/B0B6GHW1SX?tag=crwatchdog-20"
+    href="https://www.amazon.com/dp/B0B6G9TPNQ?tag=crwatchdog-20"
     target="_blank"
     rel="sponsored nofollow noopener"
     style="

@@ -33,19 +33,19 @@ Whether you need a classic multi-cup drip carafe for the whole family, a rapid s
 
 | Model | Type | Est. Price | Key Strength | The Watchdog Take |
 | :--- | :--- | :--- | :--- | :--- |
-| **[Black+Decker CM0755S](https://www.amazon.com/dp/B093DXS54M?tag=crwatchdog-20)** | Drip (5-Cup) | $34.99 | Value / Speed | A 6-minute brew cycle and a "CR Smart Buy" price tag. |
+| **[Black+Decker CM0755S](https://www.amazon.com/s?k=Black%2BDecker+CM0755S+coffee+maker&tag=crwatchdog-20)** | Drip (5-Cup) | $34.99 | Value / Speed | A 6-minute brew cycle and a "CR Smart Buy" price tag. |
 | **[Cuisinart DCC-3200](https://www.amazon.com/dp/B00MVWGQX0?tag=crwatchdog-20)** | Drip (14-Cup) | $105.78 | Optimal Temp | Flawless brew temperature for consistent flavor extraction. |
 | **[Bunn HB Heat N Brew](https://www.amazon.com/dp/B01N05O5GW?tag=crwatchdog-20)** | Drip (10-Cup) | $175.00 | Ease of Cleaning | Slower 12-minute brew, but top-tier owner reliability scores. |
 | **[Ninja CE451](https://www.amazon.com/dp/B07S98411N?tag=crwatchdog-20)** | Drip (14-Cup) | $99.99 | Removable Tank | Convenient sink fill-ups, though the carafe pours stiffly. |
 | **[Haden 75139](https://www.amazon.com/dp/B0B148KPH9?tag=crwatchdog-20)** | Drip (14-Cup) | $89.95 | Custom Control | Excellent brew performance with a handy small-batch mode. |
 | **[Cuisinart SS-10](https://www.amazon.com/dp/B014W1C2VM?tag=crwatchdog-20)** | Single-Serve | $149.00 | Speed | Near-instant first and repeat cups using standard K-Cups. |
-| **[Keurig K-Café Smart](https://www.amazon.com/dp/B0DHCJDJBW?tag=crwatchdog-20)** | Single-Serve | $165.62 | Versatility | Wi-Fi app controls and a hot/cold milk frother for lattes. |
-| **[Instant Dual Pod Plus](https://www.amazon.com/dp/B0FNWG3CNM?tag=crwatchdog-20)** | Single-Serve | ~$160 – $200 | Dual Compatibility | Accepts both Keurig K-Cups and Nespresso Original capsules. |
+| **[Keurig K-Café Smart](https://www.amazon.com/dp/B0B5W162ZP?tag=crwatchdog-20)** | Single-Serve | $165.62 | Versatility | Wi-Fi app controls and a hot/cold milk frother for lattes. |
+| **[Instant Dual Pod Plus](https://www.amazon.com/s?k=Instant+Dual+Pod+Plus+coffee+maker&tag=crwatchdog-20)** | Single-Serve | ~$160 – $200 | Dual Compatibility | Accepts both Keurig K-Cups and Nespresso Original capsules. |
 | **[Nespresso CitiZ EN267BAE](https://www.amazon.com/dp/B01M68FHZ4?tag=crwatchdog-20)** | Single-Serve | $369.95 | Espresso Quality | High-pressure European brewing with an included Aeroccino. |
-| **[Lavazza Classy Plus](https://www.amazon.com/dp/B0844KPGDX?tag=crwatchdog-20)** | Single-Serve | $159.99 | Consistency | Precise brew temperatures using Lavazza Expert capsules. |
+| **[Lavazza Classy Plus](https://www.amazon.com/dp/B08J8J3S4Y?tag=crwatchdog-20)** | Single-Serve | $159.99 | Consistency | Precise brew temperatures using Lavazza Expert capsules. |
 | **[Ninja DualBrew Pro CFP301](https://www.amazon.com/dp/B08QZSN97Z?tag=crwatchdog-20)** | Dual System | $199.99 | All-in-One Utility | Bakes 12 cups or a single K-Cup pod with easy cleaning. |
-| **[Ninja Barista System](https://www.amazon.com/dp/B0F3HH834M?tag=crwatchdog-20)** | Dual System | $229.99 | Espresso & Drip | Rapid single-serve Nespresso brewing alongside a full pot. |
-| **[Hamilton Beach 49965F](https://www.amazon.com/dp/B0DHCJDJBW?tag=crwatchdog-20)** | Dual System | $87.00 | Budget Dual | Excellent drip quality and K-Cup flexibility under $90. |
+| **[Ninja Barista System](https://www.amazon.com/dp/B0B9YP76FN?tag=crwatchdog-20)** | Dual System | $229.99 | Espresso & Drip | Rapid single-serve Nespresso brewing alongside a full pot. |
+| **[Hamilton Beach 49965F](https://www.amazon.com/s?k=Hamilton+Beach+49965F+coffee+maker&tag=crwatchdog-20)** | Dual System | $87.00 | Budget Dual | Excellent drip quality and K-Cup flexibility under $90. |
 
 ---
 
@@ -71,7 +71,7 @@ Classic drip machines remain the gold standard for daily volume brewing, relying
 * **The Blueprint:** Earns top-tier ratings for brew performance due to its consistent temperature control. It features 24-hour programmability, brew-strength adjustments (regular vs. bold), an adjustable keep-warm temperature control, and a well-balanced 14-cup glass carafe with a dripless spout.
 * **The Watchdog Take:** The benchmark everyday workhorse for busy households and entertaining.
 
-### [Black+Decker 4-in-1 5-Cup (CM0755S)](https://www.amazon.com/dp/B093DXS54M?tag=crwatchdog-20)
+### [Black+Decker 4-in-1 5-Cup (CM0755S)](https://www.amazon.com/s?k=Black%2BDecker+CM0755S+coffee+maker&tag=crwatchdog-20)
 
 <p style="text-align: center;">
   <img 
@@ -82,7 +82,7 @@ Classic drip machines remain the gold standard for daily volume brewing, relying
 </p>
 
 <div style="text-align:center; margin: 1.75rem 0;">
-  <a href="https://www.amazon.com/dp/B093DXS54M?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
+  <a href="https://www.amazon.com/s?k=Black%2BDecker+CM0755S+coffee+maker&tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
 </div>
 
 * **Price:** $34.99
@@ -140,7 +140,7 @@ Classic drip machines remain the gold standard for daily volume brewing, relying
 
 Single-serve brewers prioritize speed and zero-mess cleanup for quick morning routines.
 
-### [Keurig K-Café Smart](https://www.amazon.com/dp/B0DHCJDJBW?tag=crwatchdog-20)
+### [Keurig K-Café Smart](https://www.amazon.com/dp/B0B5W162ZP?tag=crwatchdog-20)
 
 <p style="text-align: center;">
   <img 
@@ -151,7 +151,7 @@ Single-serve brewers prioritize speed and zero-mess cleanup for quick morning ro
 </p>
 
 <div style="text-align:center; margin: 1.75rem 0;">
-  <a href="https://www.amazon.com/dp/B0DHCJDJBW?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
+  <a href="https://www.amazon.com/dp/B0B5W162ZP?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
 </div>
 
 * **Price:** $165.62
@@ -174,10 +174,10 @@ Single-serve brewers prioritize speed and zero-mess cleanup for quick morning ro
 * **Price:** $149.00
 * **The Blueprint:** Compatible with all standard K-Cups, this brewer received top marks for first-cup heat speed and repeat-cup turnaround time, delivering consistent ounce-pour measurements.
 
-### [Instant Dual Pod Plus (140-6013-01)](https://www.amazon.com/dp/B0FNWG3CNM?tag=crwatchdog-20)
+### [Instant Dual Pod Plus (140-6013-01)](https://www.amazon.com/s?k=Instant+Dual+Pod+Plus+coffee+maker&tag=crwatchdog-20)
 
 <div style="text-align:center; margin: 1.75rem 0;">
-  <a href="https://www.amazon.com/dp/B0FNWG3CNM?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
+  <a href="https://www.amazon.com/s?k=Instant+Dual+Pod+Plus+coffee+maker&tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
 </div>
 
 * **Price:** ~$160 – $200
@@ -200,7 +200,7 @@ Single-serve brewers prioritize speed and zero-mess cleanup for quick morning ro
 * **Price:** $369.95
 * **The Blueprint:** High-pressure extraction engineered specifically for rich crema on espresso and lungo pours. Includes an Aeroccino milk frother and a clear-view side water tank.
 
-### [Lavazza Classy Plus](https://www.amazon.com/dp/B0844KPGDX?tag=crwatchdog-20)
+### [Lavazza Classy Plus](https://www.amazon.com/dp/B08J8J3S4Y?tag=crwatchdog-20)
 
 <p style="text-align: center;">
   <img 
@@ -211,7 +211,7 @@ Single-serve brewers prioritize speed and zero-mess cleanup for quick morning ro
 </p>
 
 <div style="text-align:center; margin: 1.75rem 0;">
-  <a href="https://www.amazon.com/dp/B0844KPGDX?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
+  <a href="https://www.amazon.com/dp/B08J8J3S4Y?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
 </div>
 
 * **Price:** $159.99
@@ -240,7 +240,7 @@ Dual machines combine a full-pot carafe system with a single-serve pod brewer in
 * **Price:** $199.99
 * **The Blueprint:** Bakes a full 12-cup carafe in 6 minutes or dispenses individual K-Cups across multiple ounce settings. Easy disassembly makes routine descaling straightforward.
 
-### [Ninja Espresso & Coffee Barista System](https://www.amazon.com/dp/B0F3HH834M?tag=crwatchdog-20)
+### [Ninja Espresso & Coffee Barista System](https://www.amazon.com/dp/B0B9YP76FN?tag=crwatchdog-20)
 
 <p style="text-align: center;">
   <img 
@@ -251,17 +251,17 @@ Dual machines combine a full-pot carafe system with a single-serve pod brewer in
 </p>
 
 <div style="text-align:center; margin: 1.75rem 0;">
-  <a href="https://www.amazon.com/dp/B0F3HH834M?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
+  <a href="https://www.amazon.com/dp/B0B9YP76FN?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
 </div>
 
 * **Price:** $229.99
 * **The Blueprint:** Replaces standard K-Cups with Nespresso Original pods on the single-serve side while maintaining a full 12-cup drip carafe on the other.
 * **The Catch:** Maximum clearance under the single-serve dispenser is limited to travel mugs under 8 inches tall.
 
-### [Hamilton Beach Advanced 5-in-1 (49965F)](https://www.amazon.com/dp/B0DHCJDJBW?tag=crwatchdog-20)
+### [Hamilton Beach Advanced 5-in-1 (49965F)](https://www.amazon.com/s?k=Hamilton+Beach+49965F+coffee+maker&tag=crwatchdog-20)
 
 <div style="text-align:center; margin: 1.75rem 0;">
-  <a href="https://www.amazon.com/dp/B0DHCJDJBW?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
+  <a href="https://www.amazon.com/s?k=Hamilton+Beach+49965F+coffee+maker&tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
 </div>
 
 * **Price:** $87.00
@@ -271,7 +271,7 @@ Dual machines combine a full-pot carafe system with a single-serve pod brewer in
 
 ## The Watchdog Verdict
 
-If your priority is pure flavor and volume, a dedicated drip machine like the **[Cuisinart DCC-3200](https://www.amazon.com/dp/B00MVWGQX0?tag=crwatchdog-20)** or the budget-friendly **[Black+Decker CM0755S](https://www.amazon.com/dp/B093DXS54M?tag=crwatchdog-20)** will deliver the most consistent extraction temperatures. 
+If your priority is pure flavor and volume, a dedicated drip machine like the **[Cuisinart DCC-3200](https://www.amazon.com/dp/B00MVWGQX0?tag=crwatchdog-20)** or the budget-friendly **[Black+Decker CM0755S](https://www.amazon.com/s?k=Black%2BDecker+CM0755S+coffee+maker&tag=crwatchdog-20)** will deliver the most consistent extraction temperatures. 
 
 For hybrid households that split time between weekend pots and weekday morning rushes, the **[Ninja DualBrew Pro CFP301](https://www.amazon.com/dp/B08QZSN97Z?tag=crwatchdog-20)** provides the smoothest balance of speed, versatility, and easy cleaning.
 

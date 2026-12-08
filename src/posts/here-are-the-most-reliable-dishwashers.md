@@ -58,7 +58,7 @@ However, if you want to actually *like* the machine, you need to narrow that lis
 
 *   **Bosch Benchmark SHP9PCM5N:** This is CR's highest-rated dishwasher overall (Score: 85). It costs between $1,766 and $2,497, but you get what you pay for. It is pleasingly quiet, extremely energy-efficient, and top-tier at both washing and drying. It includes an adjustable upper rack and a highly functional third rack.
 
-<a href="https://www.amazon.com/s?k=Bosch+Dishwasher&tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 10px 20px; border-radius: 6px; font-weight: 700; text-decoration: none; margin-bottom: 1rem;">Shop Bosch Dishwashers on Amazon</a>
+<a href="https://www.amazon.com/dp/B0FBYFVBHV?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 10px 20px; border-radius: 6px; font-weight: 700; text-decoration: none; margin-bottom: 1rem;">Shop Bosch Dishwashers on Amazon</a>
 
 *   **Miele G7196SCVISF:** Coming in at $2,399 (Score: 79), it runs quietly and features a brilliant automatic detergent dispenser system so you never use the wrong amount of soap. Just note that while its washing is stellar, its drying performance is only graded as "so-so."
 

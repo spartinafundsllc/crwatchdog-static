@@ -31,7 +31,7 @@ featured_image_alt: "OR30SCG4X1 30 Classic Series Freestanding Gas Range with 3.
 </p>
 <div style="text-align:center; margin: 1.75rem 0;">
   <a
-    href="https://www.amazon.com/dp/B07GSFKNTK?tag=crwatchdog-20"
+    href="https://www.amazon.com/s?k=Fisher+Paykel+OR30SCG4X1+Gas+Range&tag=crwatchdog-20"
     target="_blank"
     rel="sponsored nofollow noopener"
     style="
@@ -140,7 +140,7 @@ Despite excellent broiling results, this range performs extremely poorly when ba
 
 ---
 
-### [Fisher & Paykel Classic Series 7 OR30SCG4X1](https://www.amazon.com/dp/B07GSFKNTK?tag=crwatchdog-20)
+### [Fisher & Paykel Classic Series 7 OR30SCG4X1](https://www.amazon.com/s?k=Fisher+Paykel+OR30SCG4X1+Gas+Range&tag=crwatchdog-20)
 
 
 <p>
@@ -152,7 +152,7 @@ Despite excellent broiling results, this range performs extremely poorly when ba
 </p>
 <div style="text-align:center; margin: 1.75rem 0;">
   <a
-    href="https://www.amazon.com/dp/B07GSFKNTK?tag=crwatchdog-20"
+    href="https://www.amazon.com/s?k=Fisher+Paykel+OR30SCG4X1+Gas+Range&tag=crwatchdog-20"
     target="_blank"
     rel="sponsored nofollow noopener"
     style="
@@ -224,7 +224,7 @@ If you’re specifically trying to buy a **pro-style looking range on Amazon**, 
 </div>
 
 ** — A popular “pro-style on a budget” pick with a stainless, commercial-inspired look and a large-capacity oven. Good for buyers who want high-heat burners and a straightforward layout without paying Monogram/Wolf pricing.
-- **[Kucht KNG301 (30" Gas Range)](https://www.amazon.com/dp/B088WDVJ86?tag=crwatchdog-20)
+- **[Kucht KNG301 (30" Gas Range)](https://www.amazon.com/dp/B09YDJMZPB?tag=crwatchdog-20)
 
 
 <p>
@@ -236,7 +236,7 @@ If you’re specifically trying to buy a **pro-style looking range on Amazon**, 
 </p>
 <div style="text-align:center; margin: 1.75rem 0;">
   <a
-    href="https://www.amazon.com/dp/B088WDVJ86?tag=crwatchdog-20"
+    href="https://www.amazon.com/dp/B09YDJMZPB?tag=crwatchdog-20"
     target="_blank"
     rel="sponsored nofollow noopener"
     style="

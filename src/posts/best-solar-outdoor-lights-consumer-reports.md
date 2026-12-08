@@ -177,7 +177,7 @@ Each unit uses a single LED, which casts a dimmer, softer glow than high-powered
 
 Deck lights add both beauty and safety to outdoor structures, illuminating stairs and railings so that guests can safely navigate elevation changes after dark.
 
-### [JSOT Outdoor Solar Deck Lights](https://www.amazon.com/s?k=JSOT+Outdoor+Solar+Deck+Lights+12+Pack&tag=crwatchdog-20)
+### [JSOT Outdoor Solar Deck Lights](https://www.amazon.com/dp/B07LGDBCF7?tag=crwatchdog-20)
 * **Overall Score:** 74
 * **Estimated Price:** $55.00
 * **Lights in Set:** 12

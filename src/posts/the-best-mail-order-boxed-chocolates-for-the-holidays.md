@@ -1,8 +1,8 @@
 ---
 title: "The Best Mail-Order Boxed Chocolates of 2026: What's Actually Worth the Money?"
 description: "Planning a luxury holiday gift or treating yourself to world-class bonbons? We analyze national test-kitchen ratings on top mail-order boxed chocolates from Recchiuti, Kreuther, La Maison du Chocolat, and L.A. Burdick."
-date: 2026-11-04
-updated: 2026-11-04
+date: 2026-12-08
+updated: 2026-12-08
 author: "CRWatchdog Team"
 category: "Food"
 tags: ["food", "gifts", "chocolates", "holiday-gift-guide", "buying-guide", "lifestyle"]
@@ -60,26 +60,18 @@ Until the late 19th century, chocolate was gritty, dry, and brittle. That change
 
 Today, master chocolatiers produce filled chocolates using two primary techniques:
 
-```
-┌────────────────────────────────────────────────────────────────────────┐
-│                        HOW FILLED CHOCOLATES ARE CRAFTED               │
-├───────────────────────────────────┬────────────────────────────────────┤
-│           ENROBING                │               MOLDING              │
-│  (Traditional, Rustic, Elegant)   │     (Modern, Glossy, Geometric)    │
-├───────────────────────────────────┼────────────────────────────────────┤
-│ 1. Firm centers (ganache, firm    │ 1. Tempered chocolate is poured    │
-│    caramel, marzipan, praliné)    │    into polished polycarbonate     │
-│    are slabbed, cut into cubes.   │    molds, then tipped upside down  │
-│ 2. Centers travel along a wire    │    to leave a thin chocolate shell.│
-│    belt through a continuous      │ 2. The hollow shells are filled    │
-│    "waterfall" curtain of molten  │    with soft or liquid fillings    │
-│    tempered chocolate.            │    (fruit curds, runnier caramel). │
-│ 3. A blower regulates coating     │ 3. A final layer of tempered       │
-│    thickness before rapid cooling.│    chocolate seals the bottom.     │
-│ Examples: L.A. Burdick, Maison du │ Examples: Kreuther, Stick With Me, │
-│ Chocolat, Fran's Caramels.        │ Christopher Elbow.                 │
-└───────────────────────────────────┴────────────────────────────────────┘
-```
+### How Filled Chocolates Are Crafted
+
+<div class="table-wrapper">
+
+| Stage | Enrobing (Traditional, Rustic, Elegant) | Molding (Modern, Glossy, Geometric) |
+| :--- | :--- | :--- |
+| **Step 1: Base** | Firm centers (ganache, firm caramel, marzipan, praliné) are slabbed and cut into cubes. | Tempered chocolate is poured into polished polycarbonate molds, then tipped upside down to leave a thin shell. |
+| **Step 2: Coating / Filling** | Centers travel along a wire belt through a continuous "waterfall" curtain of molten tempered chocolate. | The hollow shells are filled with soft or liquid fillings (fruit curds, runnier caramel, honey). |
+| **Step 3: Finish** | A blower regulates coating thickness before rapid cooling. | A final layer of tempered chocolate seals the bottom. |
+| **Notable Examples** | L.A. Burdick, La Maison du Chocolat, Fran's Chocolates | Kreuther, Stick With Me Sweets, Christopher Elbow |
+
+</div>
 
 Both styles can produce world-class results, but they dictate what types of fillings are possible. Enrobing requires fillings firm enough to hold their shape on a conveyor belt, whereas molding allows chocolatiers to encase delicate fruit purees, liquid honey, and velvety soft curds.
 

@@ -71,7 +71,7 @@ The testing procedure was precise:
 
 ## The Best Coolers: Lab-Tested Rankings
 
-### [RTIC Outdoors 52 Quart Ultra-Light Cooler](https://www.amazon.com/s?k=RTIC+Outdoors+52+Quart+Ultra-Light+Cooler&tag=crwatchdog-20)
+### [RTIC Outdoors 52 Quart Ultra-Light Cooler](https://www.amazon.com/dp/B09LDFJTVF?tag=crwatchdog-20)
 * **Overall Rating:** Top Pick
 * **Estimated Price:** $206.99
 * **Weight:** 21 pounds (empty)
@@ -243,7 +243,7 @@ The Pelican 50QT Elite Cooler is built like a tank and backed by a lifetime warr
 
 ---
 
-### [Coleman Classic Series 52 Quart Hard Cooler](https://www.amazon.com/s?k=Coleman+Classic+Series+52+Quart+Hard+Cooler&tag=crwatchdog-20)
+### [Coleman Classic Series 52 Quart Hard Cooler](https://www.amazon.com/dp/B07XMMB6SG?tag=crwatchdog-20)
 * **Overall Rating:** Best for Shorter Trips
 * **Estimated Price:** $44.24
 * **Weight:** 8.6 pounds (empty)
@@ -255,7 +255,7 @@ The Coleman Classic Series 52 Quart Hard Cooler is a lightweight, high-capacity 
 
 ---
 
-### [Coleman Snap 'N Go 45-Quart Collapsible Hard Cooler](https://www.amazon.com/s?k=Coleman+Snap+N+Go+45+Quart+Collapsible+Hard+Cooler&tag=crwatchdog-20)
+### [Coleman Snap 'N Go 45-Quart Collapsible Hard Cooler](https://www.amazon.com/dp/B0GF2WVDJK?tag=crwatchdog-20)
 * **Overall Rating:** Good for Storing in Tight Spaces
 * **Estimated Price:** $153.99
 * **Weight:** 16.4 pounds (empty)
@@ -271,6 +271,6 @@ The Coleman Snap 'N Go 45-Quart Collapsible Hard Cooler is a unique hybrid desig
 
 Your choice should depend entirely on your adventure style, storage space, and budget:
 
-* **For serious campers and multi-day trips:** The [RTIC Outdoors 52 Quart](https://www.amazon.com/s?k=RTIC+Outdoors+52+Quart+Ultra-Light+Cooler&tag=crwatchdog-20) offers the absolute best thermal performance for the price. If you need bear-resistance and a bulletproof build, the [Yeti Tundra 45](https://www.amazon.com/dp/B001COUOYK?tag=crwatchdog-20) is worth the premium. If you prioritize extreme durability and a lifetime warranty, the [Pelican 50QT Elite](https://www.amazon.com/dp/B06ZYC5JYH?tag=crwatchdog-20) is a tank, albeit a very heavy one.
-* **For beach days, barbecues, and short trips:** The [Igloo Latitude 52 Quart](https://www.amazon.com/dp/B081QWW7Z8?tag=crwatchdog-20) is the smartest budget buy, offering great cold retention for short trips. If you want the absolute lightest weight option, the [Coleman Classic Series 52 Quart](https://www.amazon.com/s?k=Coleman+Classic+Series+52+Quart+Hard+Cooler&tag=crwatchdog-20) is under 10 pounds and extremely affordable.
-* **For those with limited storage space:** The [Coleman Snap 'N Go](https://www.amazon.com/s?k=Coleman+Snap+N+Go+45+Quart+Collapsible+Hard+Cooler&tag=crwatchdog-20) is a neat novelty that folds flat, but its high price and poor thermal performance make it hard to recommend unless folding flat is an absolute must-have feature for you.
+* **For serious campers and multi-day trips:** The [RTIC Outdoors 52 Quart](https://www.amazon.com/dp/B09LDFJTVF?tag=crwatchdog-20) offers the absolute best thermal performance for the price. If you need bear-resistance and a bulletproof build, the [Yeti Tundra 45](https://www.amazon.com/dp/B001COUOYK?tag=crwatchdog-20) is worth the premium. If you prioritize extreme durability and a lifetime warranty, the [Pelican 50QT Elite](https://www.amazon.com/dp/B06ZYC5JYH?tag=crwatchdog-20) is a tank, albeit a very heavy one.
+* **For beach days, barbecues, and short trips:** The [Igloo Latitude 52 Quart](https://www.amazon.com/dp/B081QWW7Z8?tag=crwatchdog-20) is the smartest budget buy, offering great cold retention for short trips. If you want the absolute lightest weight option, the [Coleman Classic Series 52 Quart](https://www.amazon.com/dp/B07XMMB6SG?tag=crwatchdog-20) is under 10 pounds and extremely affordable.
+* **For those with limited storage space:** The [Coleman Snap 'N Go](https://www.amazon.com/dp/B0GF2WVDJK?tag=crwatchdog-20) is a neat novelty that folds flat, but its high price and poor thermal performance make it hard to recommend unless folding flat is an absolute must-have feature for you.

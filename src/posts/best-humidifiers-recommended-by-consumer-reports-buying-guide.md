@@ -124,7 +124,7 @@ The Honeywell HUL430B offers fantastic performance and efficiency scores based o
 </p>
 
 <p class="has-text-align-center">
-  <a class="more-link-content" href="https://www.amazon.com/dp/B09W5XCXS5?tag=crwatchdog-20">Buy Now from Amazon</a>
+  <a class="more-link-content" href="https://www.amazon.com/s?k=TaoTronics+TT-AH001+Cool+Mist+Humidifier&tag=crwatchdog-20">Buy Now from Amazon</a>
 </p>
 
 The TaoTronics TT-AH001 is a bit more difficult to use due to its complex design. However, it’s the best performer in the lot, especially in the humidistat accuracy test.

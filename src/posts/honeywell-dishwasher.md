@@ -55,7 +55,7 @@ While shopping, you might notice a very similar model: the Honeywell HPA125B. Bo
 
 Here is the difference:
 *   **[The HPA120W (White)](https://www.amazon.com/dp/B0FKCZSWCX?tag=crwatchdog-20)** is the standard, manual version. You choose between its 3 cleaning levels and set the timer yourself. 
-*   **[The HPA125B (Black)](https://www.amazon.com/dp/B0FKBRAR90?tag=crwatchdog-20)** is the upgraded "AQSense" version. It features a built-in air quality sensor that continuously monitors your room's air. It displays color-coded indicators (Green, Yellow, Red) to show your current air quality and features an **Auto Mode** that will automatically adjust the fan speed based on how polluted the air is at any given moment. 
+*   **[The HPA125B (Black)](https://www.amazon.com/s?k=Honeywell+HPA125B+HEPA+Air+Purifier&tag=crwatchdog-20)** is the upgraded "AQSense" version. It features a built-in air quality sensor that continuously monitors your room's air. It displays color-coded indicators (Green, Yellow, Red) to show your current air quality and features an **Auto Mode** that will automatically adjust the fan speed based on how polluted the air is at any given moment. 
 
 If you want a "set it and forget it" machine that ramps up automatically when you are cooking or when pollen blows in, upgrade to the HPA125. If you just want a reliable purifier to manually run while you sleep, save some cash and stick with the HPA120W.
 

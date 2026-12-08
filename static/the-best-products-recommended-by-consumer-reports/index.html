@@ -10,223 +10,13 @@
 <link rel="alternate" type="application/rss+xml" title="CRwatchdog » Comments Feed" href="/comments/feed/">
 <link rel="alternate" type="application/rss+xml" title="CRwatchdog » All Best Products Recommended by Consumer Reports in One Article Comments Feed" href="/the-best-products-recommended-by-consumer-reports/feed/">
 <link rel="canonical" href="/the-best-products-recommended-by-consumer-reports/">
-		<!-- This site uses the Google Analytics by MonsterInsights plugin v9.10.0 - Using Analytics tracking - https://www.monsterinsights.com/ -->
-							<script src="//www.googletagmanager.com/gtag/js?id=G-SGRT32JJ0N"  data-cfasync="false" data-wpfc-render="false" type="text/javascript" async></script>
-			<script data-cfasync="false" data-wpfc-render="false" type="text/javascript">
-				var mi_version = '9.10.0';
-				var mi_track_user = true;
-				var mi_no_track_reason = '';
-								var MonsterInsightsDefaultLocations = {"page_location":"\/the-best-products-recommended-by-consumer-reports\/?simply_static_page=2332"};
-								if ( typeof MonsterInsightsPrivacyGuardFilter === 'function' ) {
-					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsPrivacyGuardFilter( MonsterInsightsExcludeQuery ) : MonsterInsightsPrivacyGuardFilter( MonsterInsightsDefaultLocations );
-				} else {
-					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsExcludeQuery : MonsterInsightsDefaultLocations;
-				}
-
-								var disableStrs = [
-										'ga-disable-G-SGRT32JJ0N',
-									];
-
-				/* Function to detect opted out users */
-				function __gtagTrackerIsOptedOut() {
-					for (var index = 0; index < disableStrs.length; index++) {
-						if (document.cookie.indexOf(disableStrs[index] + '=true') > -1) {
-							return true;
-						}
-					}
-
-					return false;
-				}
-
-				/* Disable tracking if the opt-out cookie exists. */
-				if (__gtagTrackerIsOptedOut()) {
-					for (var index = 0; index < disableStrs.length; index++) {
-						window[disableStrs[index]] = true;
-					}
-				}
-
-				/* Opt-out function */
-				function __gtagTrackerOptout() {
-					for (var index = 0; index < disableStrs.length; index++) {
-						document.cookie = disableStrs[index] + '=true; expires=Thu, 31 Dec 2099 23:59:59 UTC; path=/';
-						window[disableStrs[index]] = true;
-					}
-				}
-
-				if ('undefined' === typeof gaOptout) {
-					function gaOptout() {
-						__gtagTrackerOptout();
-					}
-				}
-								window.dataLayer = window.dataLayer || [];
-
-				window.MonsterInsightsDualTracker = {
-					helpers: {},
-					trackers: {},
-				};
-				if (mi_track_user) {
-					function __gtagDataLayer() {
-						dataLayer.push(arguments);
-					}
-
-					function __gtagTracker(type, name, parameters) {
-						if (!parameters) {
-							parameters = {};
-						}
-
-						if (parameters.send_to) {
-							__gtagDataLayer.apply(null, arguments);
-							return;
-						}
-
-						if (type === 'event') {
-														parameters.send_to = monsterinsights_frontend.v4_id;
-							var hookName = name;
-							if (typeof parameters['event_category'] !== 'undefined') {
-								hookName = parameters['event_category'] + ':' + name;
-							}
-
-							if (typeof MonsterInsightsDualTracker.trackers[hookName] !== 'undefined') {
-								MonsterInsightsDualTracker.trackers[hookName](parameters);
-							} else {
-								__gtagDataLayer('event', name, parameters);
-							}
-							
-						} else {
-							__gtagDataLayer.apply(null, arguments);
-						}
-					}
-
-					__gtagTracker('js', new Date());
-					__gtagTracker('set', {
-						'developer_id.dZGIzZG': true,
-											});
-					if ( MonsterInsightsLocations.page_location ) {
-						__gtagTracker('set', MonsterInsightsLocations);
-					}
-										__gtagTracker('config', 'G-SGRT32JJ0N', {"forceSSL":"true"} );
-										window.gtag = __gtagTracker;										(function () {
-						/* https://developers.google.com/analytics/devguides/collection/analyticsjs/ */
-						/* ga and __gaTracker compatibility shim. */
-						var noopfn = function () {
-							return null;
-						};
-						var newtracker = function () {
-							return new Tracker();
-						};
-						var Tracker = function () {
-							return null;
-						};
-						var p = Tracker.prototype;
-						p.get = noopfn;
-						p.set = noopfn;
-						p.send = function () {
-							var args = Array.prototype.slice.call(arguments);
-							args.unshift('send');
-							__gaTracker.apply(null, args);
-						};
-						var __gaTracker = function () {
-							var len = arguments.length;
-							if (len === 0) {
-								return;
-							}
-							var f = arguments[len - 1];
-							if (typeof f !== 'object' || f === null || typeof f.hitCallback !== 'function') {
-								if ('send' === arguments[0]) {
-									var hitConverted, hitObject = false, action;
-									if ('event' === arguments[1]) {
-										if ('undefined' !== typeof arguments[3]) {
-											hitObject = {
-												'eventAction': arguments[3],
-												'eventCategory': arguments[2],
-												'eventLabel': arguments[4],
-												'value': arguments[5] ? arguments[5] : 1,
-											}
-										}
-									}
-									if ('pageview' === arguments[1]) {
-										if ('undefined' !== typeof arguments[2]) {
-											hitObject = {
-												'eventAction': 'page_view',
-												'page_path': arguments[2],
-											}
-										}
-									}
-									if (typeof arguments[2] === 'object') {
-										hitObject = arguments[2];
-									}
-									if (typeof arguments[5] === 'object') {
-										Object.assign(hitObject, arguments[5]);
-									}
-									if ('undefined' !== typeof arguments[1].hitType) {
-										hitObject = arguments[1];
-										if ('pageview' === hitObject.hitType) {
-											hitObject.eventAction = 'page_view';
-										}
-									}
-									if (hitObject) {
-										action = 'timing' === arguments[1].hitType ? 'timing_complete' : hitObject.eventAction;
-										hitConverted = mapArgs(hitObject);
-										__gtagTracker('event', action, hitConverted);
-									}
-								}
-								return;
-							}
-
-							function mapArgs(args) {
-								var arg, hit = {};
-								var gaMap = {
-									'eventCategory': 'event_category',
-									'eventAction': 'event_action',
-									'eventLabel': 'event_label',
-									'eventValue': 'event_value',
-									'nonInteraction': 'non_interaction',
-									'timingCategory': 'event_category',
-									'timingVar': 'name',
-									'timingValue': 'value',
-									'timingLabel': 'event_label',
-									'page': 'page_path',
-									'location': 'page_location',
-									'title': 'page_title',
-									'referrer' : 'page_referrer',
-								};
-								for (arg in args) {
-																		if (!(!args.hasOwnProperty(arg) || !gaMap.hasOwnProperty(arg))) {
-										hit[gaMap[arg]] = args[arg];
-									} else {
-										hit[arg] = args[arg];
-									}
-								}
-								return hit;
-							}
-
-							try {
-								f.hitCallback();
-							} catch (ex) {
-							}
-						};
-						__gaTracker.create = newtracker;
-						__gaTracker.getByName = newtracker;
-						__gaTracker.getAll = function () {
-							return [];
-						};
-						__gaTracker.remove = noopfn;
-						__gaTracker.loaded = true;
-						window['__gaTracker'] = __gaTracker;
-					})();
-									} else {
-										console.log("");
-					(function () {
-						function __gtagTracker() {
-							return null;
-						}
-
-						window['__gtagTracker'] = __gtagTracker;
-						window['gtag'] = __gtagTracker;
-					})();
-									}
-			</script>
-							<!-- / Google Analytics by MonsterInsights -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-5PR9ZXEHVD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5PR9ZXEHVD', { anonymize_ip: true });
+</script>
 		<script type="text/javascript">
 /* <![CDATA[ */
 window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/svg\/","svgExt":".svg","source":{"concatemoji":"\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.6.4"}};
@@ -268,10 +58,6 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15
 <link rel="stylesheet" id="wpr_icons-css" href="/wp-content/plugins/wp-responsive-menu/inc/assets/icons/wpr-icons.css?ver=3.1.8" type="text/css" media="all">
 <link rel="stylesheet" id="crwatchdog-google-fonts-css" href="//fonts.googleapis.com/css?family=Patua+One%7CRoboto%3A400%2C700%2C900&amp;ver=1.0.01" type="text/css" media="all">
 <link rel="stylesheet" id="tablepress-default-css" href="/wp-content/plugins/tablepress/css/build/default.css?ver=2.4.4" type="text/css" media="all">
-<script type="text/javascript" src="/wp-content/plugins/google-analytics-for-wordpress/assets/js/frontend-gtag.min.js?ver=9.10.0" id="monsterinsights-frontend-script-js" async="async" data-wp-strategy="async"></script>
-<script data-cfasync="false" data-wpfc-render="false" type="text/javascript" id='monsterinsights-frontend-script-js-extra'>/* <![CDATA[ */
-var monsterinsights_frontend = {"js_events_tracking":"true","download_extensions":"doc,pdf,ppt,zip,xls,docx,pptx,xlsx","inbound_paths":"[]","home_url":"","hash_tracking":"false","v4_id":"G-SGRT32JJ0N"};/* ]]> */
-</script>
 <script type="text/javascript" src="/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
 <script type="text/javascript" src="/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
 <script type="text/javascript" src="/wp-content/plugins/wp-responsive-menu/assets/js/modernizr.custom.js?ver=3.1.8" id="modernizr-js"></script>
@@ -293,18 +79,6 @@ var wprmenu = {"zooming":"no","from_width":"1023","push_width":"","menu_width":"
 <script type="application/ld+json">{"@context":"https:\/\/schema.org\/","@type":"BlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"\/the-best-products-recommended-by-consumer-reports\/"},"url":"\/the-best-products-recommended-by-consumer-reports\/","headline":"All Best Products Recommended by Consumer Reports in One Article","datePublished":"2018-05-16T19:46:28+00:00","dateModified":"2022-12-30T00:19:48+00:00","publisher":{"@type":"Organization","@id":"\/#organization","name":"CRwatchdog","logo":{"@type":"ImageObject","url":"","width":600,"height":60}},"image":{"@type":"ImageObject","url":"\/wp-content\/uploads\/2018\/05\/Consumer-Reports-Recommended-products.jpg","width":"942","height":"530"},"articleSection":"Appliances","description":"Consumer Reports offers insider knowledge on almost every product a household needs such as electronics, or even a gardening tools. The organization tests and evaluates each item thoroughly so they could arm the CR readership with the best shopping knowledge. Why wade through pages of research when you can","author":{"@type":"Person","name":"Elias Nolan","url":"\/author\/newadmin\/","image":{"@type":"ImageObject","url":"https:\/\/secure.gravatar.com\/avatar\/8e7e11ffe0c172ff398956b0ee63d2e4?s=96&d=mm&r=g","height":96,"width":96}}}</script>
 
 <link rel="pingback" href="/xmlrpc.php">
-<!-- Google Analytics -->
-<script>
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-
-ga('create', 'UA-113131081-1', 'auto');
-ga('send', 'pageview');
-</script>
-<!-- End Google Analytics -->
-
 <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({
@@ -390,7 +164,7 @@ ga('send', 'pageview');
 <h4>The HP Envy offers top of the line mainstream performance along with excellent ergonomics and display qualities for a reasonable price.</h4>
 <h4>Dell XPS 8920-7529SLKV – Best Desktop PC</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-546 aligncenter" src="/wp-content/uploads/2018/05/Dell-XPS-8930-review.jpg" alt="" width="421" height="421" srcset="/wp-content/uploads/2018/05/Dell-XPS-8930-review.jpg 1500w, /wp-content/uploads/2018/05/Dell-XPS-8930-review-150x150.jpg 150w, /wp-content/uploads/2018/05/Dell-XPS-8930-review-300x300.jpg 300w, /wp-content/uploads/2018/05/Dell-XPS-8930-review-768x768.jpg 768w, /wp-content/uploads/2018/05/Dell-XPS-8930-review-1024x1024.jpg 1024w" sizes="(max-width: 421px) 100vw, 421px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B077JDVBR3?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Dell+XPS+8920+Desktop+PC&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Dell XPS 8020-7529SLKV brings enterprise-level reliability and power into your digital life at home or in the office.<br>
 <a name="laptop"></a></p>
 <h3>Consumer Reports Recommended Laptops and Notebooks</h3>
@@ -400,19 +174,19 @@ ga('send', 'pageview');
 <p>The Lenovo Yoga 710 offers excellent portability and flexibility for users on the go without sacrificing too much processing power.</p>
 <h4>Sony Vaio Z – Best 12 to 13-Inch Laptop</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-544 aligncenter" src="/wp-content/uploads/2018/05/Sony-Vaio-Z-review.jpg" alt="" width="442" height="331" srcset="/wp-content/uploads/2018/05/Sony-Vaio-Z-review.jpg 1024w, /wp-content/uploads/2018/05/Sony-Vaio-Z-review-300x225.jpg 300w, /wp-content/uploads/2018/05/Sony-Vaio-Z-review-768x576.jpg 768w" sizes="(max-width: 442px) 100vw, 442px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B01BUUEJCI?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Sony+VAIO+Z+Laptop&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Sony Vaio Z offers best in class performance and portability packed into a sleek, and minimalist design.</p>
 <h4>Lenovo Yoga 910 – Best 14-Inch Laptop</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-543 aligncenter" src="/wp-content/uploads/2018/05/Lenovo-Yoga-910-Review.jpg" alt="" width="402" height="268" srcset="/wp-content/uploads/2018/05/Lenovo-Yoga-910-Review.jpg 1000w, /wp-content/uploads/2018/05/Lenovo-Yoga-910-Review-300x200.jpg 300w, /wp-content/uploads/2018/05/Lenovo-Yoga-910-Review-768x511.jpg 768w" sizes="(max-width: 402px) 100vw, 402px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B0719KTFTD?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Lenovo+Yoga+910+Laptop&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Lenovo Yoga 910 combines the flexibility, portability, and uniqueness of its lineage with capabilities that make it more than just a browsing laptop.</p>
 <h4>Samsung Notebook 9 – Best 15 to 16-Inch Laptop</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-542 aligncenter" src="/wp-content/uploads/2018/05/Samsung-Notebook-9-review.jpg" alt="" width="469" height="469" srcset="/wp-content/uploads/2018/05/Samsung-Notebook-9-review.jpg 1000w, /wp-content/uploads/2018/05/Samsung-Notebook-9-review-150x150.jpg 150w, /wp-content/uploads/2018/05/Samsung-Notebook-9-review-300x300.jpg 300w, /wp-content/uploads/2018/05/Samsung-Notebook-9-review-768x768.jpg 768w" sizes="(max-width: 469px) 100vw, 469px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B078BDT7PZ?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Samsung+Notebook+9+NP900X5T&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Samsung Notebook 9 sacrifices a bit of versatility, but its power and lightweight chassis more than make up for it.</p>
 <h4>Lenovo Ideapad Y700 – Best 17 to 18-Inch Laptop</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-541 aligncenter" src="/wp-content/uploads/2018/05/Lenovo-Ideapad-Y700-review.jpg" alt="" width="606" height="455" srcset="/wp-content/uploads/2018/05/Lenovo-Ideapad-Y700-review.jpg 1280w, /wp-content/uploads/2018/05/Lenovo-Ideapad-Y700-review-300x225.jpg 300w, /wp-content/uploads/2018/05/Lenovo-Ideapad-Y700-review-768x576.jpg 768w, /wp-content/uploads/2018/05/Lenovo-Ideapad-Y700-review-1024x768.jpg 1024w" sizes="(max-width: 606px) 100vw, 606px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B01LNOECNW?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Lenovo+IdeaPad+Y700+Gaming+Laptop&tag=crwatchdog-20">Buy Now</a></p>
 <p>Choose the Lenovo Ideapad Y700 if you want to a foldable computer with desktop-level gaming performance.</p>
 <h4>Asus Chromebook Flip – Best Chromebook</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-540 aligncenter" src="/wp-content/uploads/2018/05/Asus-Chromebook-Flip-review.jpg" alt="" width="498" height="363" srcset="/wp-content/uploads/2018/05/Asus-Chromebook-Flip-review.jpg 1500w, /wp-content/uploads/2018/05/Asus-Chromebook-Flip-review-300x219.jpg 300w, /wp-content/uploads/2018/05/Asus-Chromebook-Flip-review-768x560.jpg 768w, /wp-content/uploads/2018/05/Asus-Chromebook-Flip-review-1024x746.jpg 1024w" sizes="(max-width: 498px) 100vw, 498px"></p>
@@ -452,25 +226,25 @@ ga('send', 'pageview');
 <p>The Bost Quiet Comfort combines excellent audio quality with an industry-recognized expertise in noise canceling and comfort.</p>
 <h4>1more E1001 – Best IEM</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-532 aligncenter" src="/wp-content/uploads/2018/05/1more-E1001-review.jpg" alt="" width="394" height="394" srcset="/wp-content/uploads/2018/05/1more-E1001-review.jpg 1000w, /wp-content/uploads/2018/05/1more-E1001-review-150x150.jpg 150w, /wp-content/uploads/2018/05/1more-E1001-review-300x300.jpg 300w, /wp-content/uploads/2018/05/1more-E1001-review-768x768.jpg 768w" sizes="(max-width: 394px) 100vw, 394px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B01KB9K9Z0?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B0GXB2S5XX?tag=crwatchdog-20">Buy Now</a></p>
 <p>The 1more E1001 offers three drivers for each ear with brilliant sensitive which you can get for a hundred bucks.</p>
 <h4>Beats By Dr. Dre Powerbeats 2</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-531 aligncenter" src="/wp-content/uploads/2018/05/Powerbeats-2-review.jpg" alt="" width="257" height="358" srcset="/wp-content/uploads/2018/05/Powerbeats-2-review.jpg 1075w, /wp-content/uploads/2018/05/Powerbeats-2-review-215x300.jpg 215w, /wp-content/uploads/2018/05/Powerbeats-2-review-768x1072.jpg 768w, /wp-content/uploads/2018/05/Powerbeats-2-review-734x1024.jpg 734w" sizes="(max-width: 257px) 100vw, 257px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B016A6IFCW?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Beats+Powerbeats2+Wireless&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Beats By Dr. Dre Powerbeats 2 offers excellent wireless audio without costing as much as a full-blown headset.</p>
 <h4>Grado Prestige SR325e – Best Studio Headphones</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-530 aligncenter" src="/wp-content/uploads/2018/05/Grado-Prestige-SR325e-review.jpg" alt="" width="278" height="394" srcset="/wp-content/uploads/2018/05/Grado-Prestige-SR325e-review.jpg 353w, /wp-content/uploads/2018/05/Grado-Prestige-SR325e-review-212x300.jpg 212w" sizes="(max-width: 278px) 100vw, 278px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B00L1O2PDY?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B0GTN8J2VW?tag=crwatchdog-20">Buy Now</a></p>
 <p>The Grade Prestige SR325e is a widely renowned headphone that offers audiophile quality sounds and long-lasting comfort despite resting on top of your ears.</p>
 <h4>Bang and Olufsen BeoPlay H4 –Best Wireless Headset</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-529 aligncenter" src="/wp-content/uploads/2018/05/Bang-and-Olufsen-BeoPlay-H4-review.jpg" alt="" width="379" height="470" srcset="/wp-content/uploads/2018/05/Bang-and-Olufsen-BeoPlay-H4-review.jpg 1036w, /wp-content/uploads/2018/05/Bang-and-Olufsen-BeoPlay-H4-review-242x300.jpg 242w, /wp-content/uploads/2018/05/Bang-and-Olufsen-BeoPlay-H4-review-768x952.jpg 768w, /wp-content/uploads/2018/05/Bang-and-Olufsen-BeoPlay-H4-review-826x1024.jpg 826w" sizes="(max-width: 379px) 100vw, 379px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B01N6S83CL?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Bang+%26+Olufsen+Beoplay+H4&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Bang and Olufsen BeoPlay H4 outclassed a lot of popular high-end brands in both sound quality and comfort for extended use.<br>
 <a name="speaker"></a></p>
 <h3>Consumer Reports Recommended Speakers</h3>
 <h4>Braven BRV-XXL – Best Portable Speakers</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-528 aligncenter" src="/wp-content/uploads/2018/05/Braven-BRV-XXL-review.jpg" alt="" width="454" height="454" srcset="/wp-content/uploads/2018/05/Braven-BRV-XXL-review.jpg 1200w, /wp-content/uploads/2018/05/Braven-BRV-XXL-review-150x150.jpg 150w, /wp-content/uploads/2018/05/Braven-BRV-XXL-review-300x300.jpg 300w, /wp-content/uploads/2018/05/Braven-BRV-XXL-review-768x768.jpg 768w, /wp-content/uploads/2018/05/Braven-BRV-XXL-review-1024x1024.jpg 1024w" sizes="(max-width: 454px) 100vw, 454px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B01CX4U7J4?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Braven+BRV-XXL+Bluetooth+Speaker&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Braven BRV-XXL is powerful enough to keep a party going in the outdoors without sacrificing audio quality and versatility.</p>
 <h4>Sonos Play:5 – Best Home Wireless Speaker</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-527 aligncenter" src="/wp-content/uploads/2018/05/Sonos-Play5-review.jpg" alt="" width="433" height="433" srcset="/wp-content/uploads/2018/05/Sonos-Play5-review.jpg 1300w, /wp-content/uploads/2018/05/Sonos-Play5-review-150x150.jpg 150w, /wp-content/uploads/2018/05/Sonos-Play5-review-300x300.jpg 300w, /wp-content/uploads/2018/05/Sonos-Play5-review-768x768.jpg 768w, /wp-content/uploads/2018/05/Sonos-Play5-review-1024x1024.jpg 1024w" sizes="(max-width: 433px) 100vw, 433px"></p>
@@ -480,15 +254,15 @@ ga('send', 'pageview');
 <h3>Consumer Reports Recommended Phones and Wearable Tech</h3>
 <h4>Samsung Galaxy S8+ – Best Smart Phone</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-526 aligncenter" src="/wp-content/uploads/2018/05/Samsung-Galaxy-S8-review.jpg" alt="" width="436" height="436" srcset="/wp-content/uploads/2018/05/Samsung-Galaxy-S8-review.jpg 1000w, /wp-content/uploads/2018/05/Samsung-Galaxy-S8-review-150x150.jpg 150w, /wp-content/uploads/2018/05/Samsung-Galaxy-S8-review-300x300.jpg 300w, /wp-content/uploads/2018/05/Samsung-Galaxy-S8-review-768x768.jpg 768w" sizes="(max-width: 436px) 100vw, 436px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B06Y16RL4W?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B06Y1548ZS?tag=crwatchdog-20">Buy Now</a></p>
 <p>The Samsung Galaxy S8+ includes amazingly powerful performance and outstanding battery life that most flagships struggle to match</p>
 <h4>Samsung Gear S3 Frontier – Best Smart Watch</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-525 aligncenter" src="/wp-content/uploads/2018/05/Samsung-Gear-S3-Frontier-review.jpg" alt="" width="472" height="403" srcset="/wp-content/uploads/2018/05/Samsung-Gear-S3-Frontier-review.jpg 1000w, /wp-content/uploads/2018/05/Samsung-Gear-S3-Frontier-review-300x257.jpg 300w, /wp-content/uploads/2018/05/Samsung-Gear-S3-Frontier-review-768x657.jpg 768w" sizes="(max-width: 472px) 100vw, 472px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B01M7MDK5S?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B075XRMPM4?tag=crwatchdog-20">Buy Now</a></p>
 <p>The Samsung Gear S3 Frontier offers the best performance and features available along with a durability that makes it suitable for tough environments.</p>
 <h4>Fitbit Surge – Best Built-In Data Readout Wearable</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-524 aligncenter" src="/wp-content/uploads/2018/05/FitBit-Surge-review.jpg" alt="" width="300" height="334" srcset="/wp-content/uploads/2018/05/FitBit-Surge-review.jpg 522w, /wp-content/uploads/2018/05/FitBit-Surge-review-270x300.jpg 270w" sizes="(max-width: 300px) 100vw, 300px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B00N2BWHWS?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B0788HQ7DF?tag=crwatchdog-20">Buy Now</a></p>
 <p>The Fitbit Surge offers accurate readings of your heart rate and step-count for up to seven days.</p>
 <h4>Withings Go – Best Data Readout via App Wearable</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-523 aligncenter" src="/wp-content/uploads/2018/05/withings-go-review.jpg" alt="" width="447" height="444" srcset="/wp-content/uploads/2018/05/withings-go-review.jpg 1500w, /wp-content/uploads/2018/05/withings-go-review-150x150.jpg 150w, /wp-content/uploads/2018/05/withings-go-review-300x298.jpg 300w, /wp-content/uploads/2018/05/withings-go-review-768x763.jpg 768w, /wp-content/uploads/2018/05/withings-go-review-1024x1017.jpg 1024w" sizes="(max-width: 447px) 100vw, 447px"></p>
@@ -510,55 +284,55 @@ ga('send', 'pageview');
 <p>The HP OfficeJet 200 Mobile is the most convenient portable printer option for your home and office without sacrificing text and graphics output quality.</p>
 <h4>Canon imageCLASS MF229DW – Best All-in-One Printer</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-519 aligncenter" src="/wp-content/uploads/2018/05/Canon-imageCLASS-MF229DW-review.jpg" alt="" width="371" height="371" srcset="/wp-content/uploads/2018/05/Canon-imageCLASS-MF229DW-review.jpg 500w, /wp-content/uploads/2018/05/Canon-imageCLASS-MF229DW-review-150x150.jpg 150w, /wp-content/uploads/2018/05/Canon-imageCLASS-MF229DW-review-300x300.jpg 300w" sizes="(max-width: 371px) 100vw, 371px"></p>
-<p style="text-align: center;">&lt;aclass=”a�?amazon-pricea�?” href=”https://www.amazon.com/dp/B01K9OM9NW?tag=crwatchdog-20”&gt;Buy Now</p>
+<p style="text-align: center;"><a class="amazon-price" href="https://www.amazon.com/s?k=Canon+imageCLASS+MF229DW+printer&amp;tag=crwatchdog-20">Buy Now</a></p>
 <p>The Canon imageClass MF229DW does it all including high-quality scanning with excellent speed and efficiency.<br>
 <a name="dryer"></a></p>
 <h3>Consumer Reports Recommended Clothes Dryers</h3>
 <h4>Samsung DV56H9100EG – Best Electric Clothes Dryer</h4>
 <p><img loading="lazy" decoding="async" class="alignnone wp-image-518 aligncenter" src="/wp-content/uploads/2018/05/Samsung-DV56H9100EG-review-1.jpg" alt="" width="353" height="353" srcset="/wp-content/uploads/2018/05/Samsung-DV56H9100EG-review-1.jpg 1000w, /wp-content/uploads/2018/05/Samsung-DV56H9100EG-review-1-150x150.jpg 150w, /wp-content/uploads/2018/05/Samsung-DV56H9100EG-review-1-300x300.jpg 300w, /wp-content/uploads/2018/05/Samsung-DV56H9100EG-review-1-768x768.jpg 768w" sizes="(max-width: 353px) 100vw, 353px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B00IU2GWS4?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Samsung+DV56H9100EG+Electric+Dryer&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Samsung DV56H9100EG maybe a bit noisier than the rest, but it’s drying performance and ease of use leads the pack.</p>
 <h4>Samsung DV56H9100GG – Best Gas Dryer</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-548 aligncenter" src="/wp-content/uploads/2018/05/Samsung-DV56H9100GG-review.jpg" alt="" width="472" height="472" srcset="/wp-content/uploads/2018/05/Samsung-DV56H9100GG-review.jpg 225w, /wp-content/uploads/2018/05/Samsung-DV56H9100GG-review-150x150.jpg 150w" sizes="(max-width: 472px) 100vw, 472px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B00IU2H0SA?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Samsung+DV56H9100GG+Gas+Dryer&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Samsung DV56H9100GG is also the leader in the gas segment like its electric variant when it comes to drying performance and convenience.<br>
 <a name="wash"></a></p>
 <h3>Consumer Reports Recommended Washers</h3>
 <h4>Maytag Maxima MHW8200FW – Best Front Load Washer</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-491 aligncenter" src="/wp-content/uploads/2018/05/Maytag-Maxima-MHW8200FW-review.jpg" alt="" width="289" height="369" srcset="/wp-content/uploads/2018/05/Maytag-Maxima-MHW8200FW-review.jpg 783w, /wp-content/uploads/2018/05/Maytag-Maxima-MHW8200FW-review-235x300.jpg 235w, /wp-content/uploads/2018/05/Maytag-Maxima-MHW8200FW-review-768x981.jpg 768w" sizes="(max-width: 289px) 100vw, 289px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B00EXS57C6?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Maytag+Maxima+MHW8200FW+Washer&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Maytag Maxima energy and water efficiency makes it environment and cost friendly while keeping your clothes in tip-top shape.</p>
 <h4>Samsung WA45K7600AW – Best Top-Load High-Efficiency Washer</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-515 aligncenter" src="/wp-content/uploads/2018/05/Samsung-WA45K7600AW-review-1.jpg" alt="" width="605" height="464" srcset="/wp-content/uploads/2018/05/Samsung-WA45K7600AW-review-1.jpg 802w, /wp-content/uploads/2018/05/Samsung-WA45K7600AW-review-1-300x230.jpg 300w, /wp-content/uploads/2018/05/Samsung-WA45K7600AW-review-1-768x589.jpg 768w" sizes="(max-width: 605px) 100vw, 605px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B07117ZYF4?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Samsung+WA45K7600AW+Top+Load+Washer&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Samsung WA45K7600AW uses significantly less water while being able to handle heavy loads in one go.<br>
 <a name="genset"></a></p>
 <h3>Consumer Reports Recommended Generators</h3>
 <h4>Honda EU7000is – Best Portable Generator</h4>
 <p><img loading="lazy" decoding="async" class="alignnone wp-image-513 aligncenter" src="/wp-content/uploads/2018/05/Honda-EU7000is-review.jpg" alt="" width="356" height="356" srcset="/wp-content/uploads/2018/05/Honda-EU7000is-review.jpg 500w, /wp-content/uploads/2018/05/Honda-EU7000is-review-150x150.jpg 150w, /wp-content/uploads/2018/05/Honda-EU7000is-review-300x300.jpg 300w" sizes="(max-width: 356px) 100vw, 356px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B01B1LPT7K?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B0DHYKDMQJ?tag=crwatchdog-20">Buy Now</a></p>
 <p>The Honda EU7000is is the priciest compact genset tested by Consumer Reports, but it provides the cleanest power at the lowest level of noise.</p>
 <h4>Kohler 14RESAL – Best Stationary Generator</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-512 aligncenter" src="/wp-content/uploads/2018/05/Kohler-14RESAL-review.jpg" alt="" width="656" height="437" srcset="/wp-content/uploads/2018/05/Kohler-14RESAL-review.jpg 1500w, /wp-content/uploads/2018/05/Kohler-14RESAL-review-300x200.jpg 300w, /wp-content/uploads/2018/05/Kohler-14RESAL-review-768x512.jpg 768w, /wp-content/uploads/2018/05/Kohler-14RESAL-review-1024x683.jpg 1024w" sizes="(max-width: 656px) 100vw, 656px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B004Q0KJII?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Kohler+14RESAL+Standby+Generator&tag=crwatchdog-20">Buy Now</a></p>
 <p>The easy to setup and use Kohler 14RESAL provides a healthy amount of clean power with minimal noise<br>
 <a name="mower"></a></p>
 <h3>Consumer Reports Recommended Lawn Mowers and Tractors</h3>
 <h4>Honda HRX2175VYA – Best Gas Multiple Speed Self Propelled Mower</h4>
 <p><img loading="lazy" decoding="async" class="alignnone wp-image-511 aligncenter" src="/wp-content/uploads/2018/05/Honda-HRX2175VYA-review.jpg" alt="" width="348" height="348" srcset="/wp-content/uploads/2018/05/Honda-HRX2175VYA-review.jpg 500w, /wp-content/uploads/2018/05/Honda-HRX2175VYA-review-150x150.jpg 150w, /wp-content/uploads/2018/05/Honda-HRX2175VYA-review-300x300.jpg 300w" sizes="(max-width: 348px) 100vw, 348px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B00S6Z2QHQ?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Honda+HRX2175VYA+Lawn+Mower&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Honda HRX2175VYA offers the best value despite its higher price tag due to its excellent performance in just about every aspect of mowing.</p>
 <h4>Toro SmartStow 20339 – Best Single Speed Self Propelled Mower</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-510 aligncenter" src="/wp-content/uploads/2018/05/Toro-SmartStow-20339-review.jpg" alt="" width="385" height="385" srcset="/wp-content/uploads/2018/05/Toro-SmartStow-20339-review.jpg 500w, /wp-content/uploads/2018/05/Toro-SmartStow-20339-review-150x150.jpg 150w, /wp-content/uploads/2018/05/Toro-SmartStow-20339-review-300x300.jpg 300w" sizes="(max-width: 385px) 100vw, 385px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B00MJ1OA6I?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Toro+SmartStow+20339+Lawn+Mower&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Toro SmartStow 20339 offers great mulching and side charging while being user-friendly and reasonably priced.</p>
 <h4>Troy-Bilt TB WC28 – Best Wide Deck Multi-Speed Self Propelled Mower</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-509 aligncenter" src="/wp-content/uploads/2018/05/Troy-Bilt-TB-WC28-review.jpg" alt="" width="437" height="418" srcset="/wp-content/uploads/2018/05/Troy-Bilt-TB-WC28-review.jpg 1233w, /wp-content/uploads/2018/05/Troy-Bilt-TB-WC28-review-300x287.jpg 300w, /wp-content/uploads/2018/05/Troy-Bilt-TB-WC28-review-768x735.jpg 768w, /wp-content/uploads/2018/05/Troy-Bilt-TB-WC28-review-1024x980.jpg 1024w" sizes="(max-width: 437px) 100vw, 437px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B01BY9YYB6?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Troy-Bilt+TB+WC28+Lawn+Mower&tag=crwatchdog-20">Buy Now</a></p>
 <p>The easy to use and affordably priced Troy-Bilt TB WC28 offers superb performance in bagging, mulching, and side-discharging.</p>
 <h4>Ego LM2101 – Best Electric Battery Push Mowers</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-508 aligncenter" src="/wp-content/uploads/2018/05/Ego-LM2101-review.jpg" alt="" width="299" height="299" srcset="/wp-content/uploads/2018/05/Ego-LM2101-review.jpg 1000w, /wp-content/uploads/2018/05/Ego-LM2101-review-150x150.jpg 150w, /wp-content/uploads/2018/05/Ego-LM2101-review-300x300.jpg 300w, /wp-content/uploads/2018/05/Ego-LM2101-review-768x768.jpg 768w" sizes="(max-width: 299px) 100vw, 299px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B006ZHLIP8?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=EGO+LM2101+Cordless+Lawn+Mower&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Ego LM2101 is the easiest to control and utilize for your home gardening needs.</p>
 <h4>Troy-Bilt Mustang 42 – Best Zero-Turn-Radius Lawn Tractor</h4>
 <p><img loading="lazy" decoding="async" class="alignnone wp-image-240 aligncenter" src="/wp-content/uploads/2018/03/Troy-Bilt-Mustang-46.jpg" alt="Troy-Bilt Mustang 46" width="466" height="340" srcset="/wp-content/uploads/2018/03/Troy-Bilt-Mustang-46.jpg 598w, /wp-content/uploads/2018/03/Troy-Bilt-Mustang-46-300x219.jpg 300w" sizes="(max-width: 466px) 100vw, 466px"></p>
@@ -576,7 +350,7 @@ ga('send', 'pageview');
 <h3>Consumer Reports Recommended String Trimmers</h3>
 <h4>Black+Decker GH3000 – Best Corded String Trimmer</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-505 aligncenter" src="/wp-content/uploads/2018/05/BlackDecker-GH3000-review.jpg" alt="" width="374" height="374" srcset="/wp-content/uploads/2018/05/BlackDecker-GH3000-review.jpg 500w, /wp-content/uploads/2018/05/BlackDecker-GH3000-review-150x150.jpg 150w, /wp-content/uploads/2018/05/BlackDecker-GH3000-review-300x300.jpg 300w" sizes="(max-width: 374px) 100vw, 374px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B00BIOEY2W?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=BLACK%2BDECKER+GH3000+String+Trimmer&tag=crwatchdog-20">Buy Now</a></p>
 <p>The Black+Decker GH300 is the cheapest option in the lineup, but it has the most powerful motor that produces substantial power and cutting performance.</p>
 <h4>Echo SRM-230 – Best Gas Straight Shaft String Trimmers</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-504 aligncenter" src="/wp-content/uploads/2018/05/Echo-SRM-230-review.jpg" alt="" width="363" height="363" srcset="/wp-content/uploads/2018/05/Echo-SRM-230-review.jpg 1000w, /wp-content/uploads/2018/05/Echo-SRM-230-review-150x150.jpg 150w, /wp-content/uploads/2018/05/Echo-SRM-230-review-300x300.jpg 300w, /wp-content/uploads/2018/05/Echo-SRM-230-review-768x768.jpg 768w" sizes="(max-width: 363px) 100vw, 363px"></p>
@@ -594,15 +368,15 @@ ga('send', 'pageview');
 <p>The LG LDC24370ST is an excellent option if you want superior cooling control and energy efficiency with a median price tag.</p>
 <h4>Samsung RF28HDEDPWW – Best Three Door French Door Refrigerator</h4>
 <p><img loading="lazy" decoding="async" class="alignnone size-full wp-image-501 aligncenter" src="/wp-content/uploads/2018/05/Samsung-RF28HDEDPWW-review.jpg" alt="" width="598" height="436" srcset="/wp-content/uploads/2018/05/Samsung-RF28HDEDPWW-review.jpg 598w, /wp-content/uploads/2018/05/Samsung-RF28HDEDPWW-review-300x219.jpg 300w" sizes="(max-width: 598px) 100vw, 598px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B00WZEXEZM?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Samsung+RF28HDEDPWW+French+Door+Refrigerator&tag=crwatchdog-20">Buy Now</a></p>
 <p>Not only does the Samsung RF28HDEDPWW look and feel premium, but it also carries excellent noise mitigation and temperature performance.</p>
 <h4>Samsung RF22K9381SR –Best Four Door French Door Refrigerator</h4>
 <p><img loading="lazy" decoding="async" class="alignnone size-full wp-image-500 aligncenter" src="/wp-content/uploads/2018/05/Samsung-RF22K9381SR-review.jpg" alt="" width="500" height="500" srcset="/wp-content/uploads/2018/05/Samsung-RF22K9381SR-review.jpg 500w, /wp-content/uploads/2018/05/Samsung-RF22K9381SR-review-150x150.jpg 150w, /wp-content/uploads/2018/05/Samsung-RF22K9381SR-review-300x300.jpg 300w" sizes="(max-width: 500px) 100vw, 500px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B01E7Q4COM?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=Samsung+RF22K9381SR+Counter+Depth+Refrigerator&tag=crwatchdog-20">Buy Now</a></p>
 <p>If you want a middle-priced model that packs a sophisticated design with an equally modernized functionality, the Samsung RF22K9831SR is Consumer Report’s best pick.</p>
 <h4>GE Profile PSS28KSHSS – Best Side by Side Refrigerator</h4>
 <p><img loading="lazy" decoding="async" class="wp-image-499 aligncenter" src="/wp-content/uploads/2018/05/GE-Profile-PSS28KSHSS-review.jpg" alt="" width="450" height="468" srcset="/wp-content/uploads/2018/05/GE-Profile-PSS28KSHSS-review.jpg 960w, /wp-content/uploads/2018/05/GE-Profile-PSS28KSHSS-review-288x300.jpg 288w, /wp-content/uploads/2018/05/GE-Profile-PSS28KSHSS-review-768x800.jpg 768w" sizes="(max-width: 450px) 100vw, 450px"></p>
-<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/dp/B00Q640HSE?tag=crwatchdog-20">Buy Now</a></p>
+<p style="text-align: center;"><a class="a�?amazon-pricea�?" href="https://www.amazon.com/s?k=GE+Profile+PSS28KSHSS+Refrigerator&tag=crwatchdog-20">Buy Now</a></p>
 <p>If kitchen space is abundant and you want a stellar performer, the GE Profile PS228KSHSS is the number one candidate.</p>
 <h4>Thermador Freedom Collection T36BT810NS – Best Built-in Refrigerator</h4>
 <p><img loading="lazy" decoding="async" class="alignnone size-full wp-image-498 aligncenter" src="/wp-content/uploads/2018/05/Thermador-Freedom-Collection-T36BT810NS-review.jpg" alt="" width="325" height="419" srcset="/wp-content/uploads/2018/05/Thermador-Freedom-Collection-T36BT810NS-review.jpg 325w, /wp-content/uploads/2018/05/Thermador-Freedom-Collection-T36BT810NS-review-233x300.jpg 233w" sizes="(max-width: 325px) 100vw, 325px"></p>

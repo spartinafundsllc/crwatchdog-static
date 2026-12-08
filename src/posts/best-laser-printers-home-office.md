@@ -61,7 +61,7 @@ While they do have a larger footprint and struggle with high-resolution photo pr
 *   **The Watchdog Take:** Most people do 99% of their printing in black and white. If you don't mind going to an office supply store for that rare color print, this monochrome all-in-one is an absolute powerhouse. It gets top marks for speed and excellent text quality. Best of all, it gives you a built-in scanner, copier, and a highly convenient auto-document feeder. Brother's all-in-one monochrome machines also boast excellent marks for both predicted reliability and owner satisfaction, making this a safe bet for a long-term investment.
 
 ## 3. Best Single-Function Color Laser Printer
-### [Brother HL-L3295CDW](https://www.amazon.com/s?k=Brother+HL-L3295CDW&tag=crwatchdog-20)
+### [Brother HL-L3295CDW](https://www.amazon.com/dp/B0CFCLDWZZ?tag=crwatchdog-20)
 
 <p style="text-align: center;">
   <img 
@@ -71,7 +71,7 @@ While they do have a larger footprint and struggle with high-resolution photo pr
   />
 </p>
 <div style="text-align:center; margin: 1.75rem 0;">
-  <a href="https://www.amazon.com/s?k=Brother+HL-L3295CDW&tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
+  <a href="https://www.amazon.com/dp/B0CFCLDWZZ?tag=crwatchdog-20" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background-color: #2a68c4; color: #fff; padding: 14px 26px; border-radius: 6px; font-weight: 700; font-size: 1.2rem; text-decoration: none; text-transform: uppercase;">Check Price on Amazon</a>
 </div>
 
 *   **Overall Score:** 79
